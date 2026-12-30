@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FESS operatsiyasi</title>
-<meta name="claude:search" content="LOR-jarroh Mirkamol Nosirjonovning FESS operatsiyasi (burun bo‘shliqlarini endoskop bilan, yuzda kesiksiz ochish) uchun taklif saytining oq-ko‘k varianti, adenoid-lor sayti uslubida. Uchta bo‘limi bor: taklif, bemorlarning matnli sharhlari va Telegram orqali qabulga yozilish. Boshqa nomlari: FESS landing, LOR sayti, sinusit va burun polipi operatsiyasi sahifasi, ikkinchi variant.">
+<meta name="claude:search" content="LOR-jarroh Mirkamol Nosirjonovning FESS operatsiyasi (burun bo‘shliqlarini endoskop bilan, yuzda kesiksiz ochish) uchun taklif saytining oq-ko‘k varianti, adenoid-lor sayti uslubida. Uchta bo‘limi bor: taklif, Telegram’dagi yozma sharhlar skrinshotlari va Telegram orqali qabulga yozilish. Boshqa nomlari: FESS landing, LOR sayti, sinusit va burun polipi operatsiyasi sahifasi, ikkinchi variant.">
 <meta name="description" content="Burun bo‘shliqlarini endoskop bilan operatsiya qilish (FESS). Bemorlar sharhlari va qabulga yozilish.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%231F6BFF'/%3E%3Cpath d='M13.5 4.5c-.3 5-2.3 7.5-5.7 11.5-1.5 1.8-.5 4.2 1.8 4.2 1 1.5 3.3 1.8 4.7.5M20 22v-9.5M16.5 16l3.5-3.5 3.5 3.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -141,30 +141,43 @@
   .yorliq-b i { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; color: #fff; background: var(--kok); }
   @keyframes suzish { 50% { transform: translateY(-10px); } }
 
-  /* ---------- 2. Bemorlar sharhlari ---------- */
-  .sharhlar { padding: 100px 0 110px; background: #F4F8FD; }
-  .sharhlar-bosh { max-width: 760px; margin-bottom: 52px; }
-  .sharhlar-bosh h2 + p { max-width: 620px; margin-top: 20px; font-size: 18px; color: var(--siyoh-2); text-wrap: pretty; }
-  .sharhlar-qator { columns: 3; column-gap: 20px; }
+  /* ---------- 2. Yozma sharhlar (Telegram skrinshotlari) ---------- */
+  .sharhlar { padding: 100px 0 96px; background: #F4F8FD; }
+  .sharhlar-bosh { margin-bottom: 52px; }
+  .sharhlar-bosh h2 + p { max-width: 640px; margin-top: 20px; font-size: 18px; color: var(--siyoh-2); text-wrap: pretty; }
+  .devor { --oraliq: 18px; position: relative; display: flex; align-items: flex-start; gap: var(--oraliq); }
+  .devor.yigiq { overflow: hidden; }
+  .devor.yigiq::after { content: ""; position: absolute; inset: auto 0 0; height: 200px; pointer-events: none; background: linear-gradient(rgba(244,248,253,0), #F4F8FD 88%); }
+  .devor-ustun { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--oraliq); }
   .sharh {
-    break-inside: avoid;
-    margin-bottom: 20px;
-    padding: 28px 28px 26px;
-    border-radius: var(--radius);
-    border: 1px solid var(--chiziq);
+    display: block; width: 100%;
+    border-radius: 18px; overflow: hidden;
     background: #fff;
-    transition: transform .3s, box-shadow .3s, border-color .3s;
+    box-shadow: 0 1px 2px rgba(11,27,51,.05), 0 14px 34px -18px rgba(11,27,51,.28);
+    cursor: zoom-in;
+    transition: transform .3s, box-shadow .3s;
   }
-  .sharh:hover { transform: translateY(-4px); border-color: transparent; box-shadow: var(--soya); }
-  .sharh::before { content: "“"; display: block; height: 34px; font-family: var(--serif); font-size: 72px; line-height: .86; color: var(--kok); }
-  .sharh blockquote { font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; white-space: pre-line; }
-  .sharh blockquote b { display: block; margin-bottom: 8px; font-size: 18px; font-weight: 700; line-height: 1.35; letter-spacing: -.01em; }
-  .sharh.bosh blockquote { color: var(--siyoh-2); }
-  .sharh.bosh blockquote b { color: var(--siyoh); }
-  .sharh footer { display: flex; align-items: center; gap: 12px; margin-top: 22px; }
-  .sharh footer i { flex: none; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; font-size: 16px; font-weight: 800; font-style: normal; color: var(--kok); background: #E8F1FF; }
-  .sharh footer b { display: block; font-size: 15px; font-weight: 700; line-height: 1.35; }
-  .sharh footer span { display: block; font-size: 13px; line-height: 1.4; color: var(--xira); }
+  .sharh:hover { transform: translateY(-4px); box-shadow: 0 1px 2px rgba(11,27,51,.05), 0 24px 44px -18px rgba(11,27,51,.35); }
+  .sharh img { width: 100%; height: auto; }
+  .sharh.yangi { animation: chiqish .5s var(--yumshoq) both; }
+  @keyframes chiqish { from { opacity: 0; transform: translateY(16px); } }
+  .yana { position: relative; z-index: 2; margin-top: -34px; text-align: center; }
+  .yana[hidden] { display: none; }
+  .yana p { margin-bottom: 22px; font-size: clamp(26px, 3vw, 38px); font-weight: 800; line-height: 1.1; letter-spacing: -.025em; }
+  .yana em { font-family: var(--serif); font-weight: 400; letter-spacing: -.01em; color: var(--kok); }
+  .yana .tugma { min-width: min(460px, 100%); min-height: 64px; background: linear-gradient(135deg, #3D8BFF, var(--kok) 45%, #1450D8); }
+  .yana .tugma span { padding: 2px 10px; border-radius: 999px; font-size: 13px; background: rgba(255,255,255,.22); }
+
+  .katta-sharh { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 30px 84px; border: 0; background: transparent; }
+  .katta-sharh[open] { display: grid; place-items: center; }
+  .katta-sharh::backdrop { background: rgba(10,29,61,.9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .katta-sharh img { max-width: min(620px, 100%); max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); width: auto; height: auto; border-radius: 16px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.6); }
+  .katta-sharh button { position: absolute; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: rgba(255,255,255,.16); transition: background .2s; }
+  .katta-sharh button:hover { background: rgba(255,255,255,.3); }
+  .katta-sharh button:focus-visible { outline-color: #fff; }
+  .katta-sharh .yop { right: 18px; top: 18px; }
+  .katta-sharh .old { left: 18px; top: 50%; margin-top: -26px; }
+  .katta-sharh .key { right: 18px; top: 50%; margin-top: -26px; }
 
   /* ---------- 3. Qabulga yozilish ---------- */
   .qabul { padding: 90px 0 100px; scroll-margin-top: 4px; }
@@ -216,7 +229,6 @@
     .taklif .ich { grid-template-columns: minmax(0, 1fr); gap: 44px; }
     .taklif h1 { font-size: clamp(34px, 7vw, 58px); }
     .portret { width: 100%; max-width: 480px; margin-inline: auto; }
-    .sharhlar-qator { columns: 2; }
   }
   @media (max-width: 680px) {
     .ich { width: calc(100% - 32px); }
@@ -226,15 +238,20 @@
     .taklif .ustyozuv { font-size: min(13px, (100vw - 32px) / 28); letter-spacing: .08em; white-space: nowrap; }
     .taklif h1 { margin-bottom: 20px; font-size: min(56px, (100vw - 32px) / 9.9); line-height: 1.12; }
     .taklif-izoh { margin-bottom: 28px; font-size: 17px; }
-    .sharhlar { padding: 64px 0 60px; }
+    .sharhlar { padding: 64px 0 56px; }
     .sharhlar-bosh { margin-bottom: 32px; }
     .sharhlar-bosh h2 + p { margin-top: 14px; font-size: 17px; }
-    .sharhlar-qator { columns: 1; }
+    .devor { --oraliq: 10px; }
+    .yana .tugma { gap: 8px; padding: 14px 12px; font-size: min(16px, 4vw); white-space: nowrap; }
+    .sharh { border-radius: 12px; }
+    .katta-sharh { padding: 78px 12px 92px; }
+    .katta-sharh img { max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); }
+    .katta-sharh .old { left: calc(50% - 62px); top: auto; bottom: 22px; }
+    .katta-sharh .key { right: calc(50% - 62px); top: auto; bottom: 22px; }
     .yorliq { padding: 11px 14px; border-radius: 16px; }
     .yorliq b { font-size: 19px; }
     .yorliq-a { top: 33%; padding: 9px 12px; }
     .yorliq-a span { font-size: 12px; }
-    .sharh { margin-bottom: 14px; padding: 24px 22px 22px; }
     .qabul { padding: 56px 0 60px; scroll-margin-top: 20px; }
     .qabul-karta { padding: 56px 20px; border-radius: 28px; }
     .qabul-izoh { font-size: 17px; }
@@ -254,6 +271,7 @@
     .yorliq { animation: none; }
     .js .chiq { opacity: 1; transform: none; transition: none; }
     .tugma, .sharh { transition: none; }
+    .sharh.yangi { animation: none; }
   }
 </style>
 <script>document.documentElement.classList.add("js");</script>
@@ -308,18 +326,34 @@
   </div>
 </section>
 
-<!-- ============ 2. BEMORLAR SHARHLARI (matn) ============
-     Matn, ism va izoh pastdagi SOZLAMA ro‘yxatidan olinadi. -->
+<!-- ============ 2. YOZMA SHARHLAR (Telegram skrinshotlari) ============
+     Rasmlar "sharhlar" papkasida, ro‘yxati pastdagi SOZLAMA ichida.
+     DIQQAT: hozirgi sharhlar adenoid operatsiyasi haqida. FESS bemorlarining
+     sharhlari qo‘yilganda, quyidagi uchta yozuvni ham almashtiring. -->
 <section class="sharhlar" id="sharhlar" aria-labelledby="sharhlar-h">
   <div class="ich">
     <div class="sharhlar-bosh chiq">
-      <p class="ustyozuv"><i></i>Sharhlar</p>
-      <h2 id="sharhlar-h">Bemorlar <em>yozgan fikrlar</em></h2>
-      <p>Operatsiyadan o‘tgan bemorlarning o‘z so‘zlari. Natija har kimda har xil bo‘lishi mumkin.</p>
+      <p class="ustyozuv"><i></i>Yozma sharhlar</p>
+      <h2 id="sharhlar-h">Ota-onalar <em>qoldirgan yozma xabarlar</em></h2>
+      <p>Bu xabarlarni farzandi Dr. Mirkamolda <b>adenoid operatsiyasidan</b> o‘tgan <span style="white-space:nowrap">ota-onalar</span> yozgan. Natija har kimda har xil bo‘lishi mumkin.</p>
     </div>
-    <div class="sharhlar-qator chiq" id="sharhlar-qator"></div>
+    <div class="devor yigiq chiq" id="devor"></div>
+    <div class="yana" id="yana">
+      <p>Yana <em>sharh</em> kerakmi?</p>
+      <button class="tugma" id="hammasi" type="button" aria-controls="devor">
+        Barcha sharhlarni ko‘rsatish <span id="qoldi"></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </div>
   </div>
 </section>
+
+<dialog class="katta-sharh" id="katta" aria-label="Sharh, kattalashtirilgan">
+  <img id="katta-rasm" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="">
+  <button class="old" type="button" aria-label="Oldingi sharh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></button>
+  <button class="key" type="button" aria-label="Keyingi sharh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+  <button class="yop" type="button" autofocus aria-label="Yopish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</dialog>
 
 <!-- ============ 3. QABULGA YOZILISH ============ -->
 <section class="qabul" id="qabul" aria-labelledby="qabul-h">
@@ -373,16 +407,33 @@ const SOZLAMA = {
   manzil: "Toshkent shahar, Yunusobod tumani, Shahriston metro yonida, «ProfMed Service» klinikasi",
   litsenziya: "",                    // raqam yozilsa, sahifa pastida chiqadi
 
-  // Bemorlar sharhlari. Faqat bemorning o‘zi yozgan haqiqiy matn qo‘yiladi.
-  //   matn: sharh matni; ism: bemor ismi; izoh: masalan "Burun polipi, 3 oy oldin"
-  //   Qator qo‘shsangiz, karta qo‘shiladi. "matn" bo‘sh bo‘lsa, "savol" ko‘rinib turadi.
+  // Yozma sharhlar: Telegram skrinshotlari. Faqat haqiqiy sharhlar qo‘yiladi.
+  //   Rasmni "sharhlar" papkasiga soling va shu yerga bitta qator qo‘shing.
+  //   en va boy rasmning o‘lchami (yozilmasa ham ishlaydi).
+  boshida: 10,       // tugma bosilguncha nechta sharh ko‘rinadi
   sharhlar: [
-    { matn: "", ism: "", izoh: "", savol: "Operatsiyadan oldin nima bezovta qilardi?" },
-    { matn: "", ism: "", izoh: "", savol: "Nega operatsiyaga qaror qildingiz?" },
-    { matn: "", ism: "", izoh: "", savol: "Operatsiya kuni qanday o‘tdi?" },
-    { matn: "", ism: "", izoh: "", savol: "Birinchi hafta qanday kechdi?" },
-    { matn: "", ism: "", izoh: "", savol: "Hozir nafas olish qanday?" },
-    { matn: "", ism: "", izoh: "", savol: "Ikkilanayotganlarga nima deysiz?" }
+    { rasm: "sharhlar/01.webp", en: 591, boy: 719 },
+    { rasm: "sharhlar/02.webp", en: 800, boy: 527 },
+    { rasm: "sharhlar/03.webp", en: 538, boy: 721 },
+    { rasm: "sharhlar/04.webp", en: 563, boy: 1030 },
+    { rasm: "sharhlar/05.webp", en: 537, boy: 723 },
+    { rasm: "sharhlar/06.webp", en: 591, boy: 1122 },
+    { rasm: "sharhlar/07.webp", en: 536, boy: 891 },
+    { rasm: "sharhlar/08.webp", en: 563, boy: 1048 },
+    { rasm: "sharhlar/09.webp", en: 591, boy: 947 },
+    { rasm: "sharhlar/10.webp", en: 591, boy: 662 },
+    { rasm: "sharhlar/11.webp", en: 591, boy: 1113 },
+    { rasm: "sharhlar/12.webp", en: 561, boy: 1044 },
+    { rasm: "sharhlar/13.webp", en: 591, boy: 1005 },
+    { rasm: "sharhlar/14.webp", en: 591, boy: 973 },
+    { rasm: "sharhlar/15.webp", en: 591, boy: 927 },
+    { rasm: "sharhlar/16.webp", en: 562, boy: 1088 },
+    { rasm: "sharhlar/17.webp", en: 591, boy: 994 },
+    { rasm: "sharhlar/18.webp", en: 561, boy: 1105 },
+    { rasm: "sharhlar/19.webp", en: 586, boy: 684 },
+    { rasm: "sharhlar/20.webp", en: 431, boy: 1033 },
+    { rasm: "sharhlar/21.webp", en: 561, boy: 1115 },
+    { rasm: "sharhlar/22.webp", en: 591, boy: 995 }
   ]
 };
 
@@ -451,38 +502,103 @@ const SOZLAMA = {
     });
   }
 
-  function yasa(teg, sinf, matn) {
-    const el = document.createElement(teg);
-    if (sinf) el.className = sinf;
-    if (matn) el.textContent = matn;
-    return el;
-  }
-
-  // Matnli sharhlar
+  // Yozma sharhlar devori: rasmlar ustunlarga teng taqsimlanadi, bosilsa kattalashadi
   function sharhlar() {
-    const royxat = top1("#sharhlar-qator");
-    SOZLAMA.sharhlar.filter(Boolean).forEach((v) => {
-      const matn = toza(v.matn);
-      const ism = toza(v.ism);
-      const karta = yasa("figure", matn ? "sharh" : "sharh bosh");
-      const soz = yasa("blockquote");
-      if (matn) soz.textContent = matn;
-      else soz.append(yasa("b", "", toza(v.savol)), "Bemorning javobi shu yerga yoziladi.");
+    const devor = top1("#devor");
+    const yana = top1("#yana");
+    const malumot = SOZLAMA.sharhlar.filter((v) => v && toza(v.rasm));
+    const boshida = Math.max(1, SOZLAMA.boshida || 10);
+    let ustunSoni = 0;
 
-      const past = yasa("footer");
-      const belgi = yasa("i", "", (ism || "B").charAt(0).toUpperCase());
-      belgi.setAttribute("aria-hidden", "true");
-      const kim = yasa("div");
-      kim.append(yasa("b", "", ism || "Bemor ismi"));
-      const izoh = toza(v.izoh) || (matn ? "" : "Tashxisi va operatsiya vaqti");
-      if (izoh) kim.append(yasa("span", "", izoh));
-      past.append(belgi, kim);
-
-      const tag = yasa("figcaption");
-      tag.append(past);
-      karta.append(soz, tag);
-      royxat.append(karta);
+    const kartalar = malumot.map((v, i) => {
+      const tugma = document.createElement("button");
+      tugma.type = "button";
+      tugma.className = "sharh";
+      tugma.setAttribute("aria-label", (i + 1) + "-sharhni kattalashtirish");
+      const rasm = document.createElement("img");
+      rasm.alt = "Ota-onaning Telegramdagi sharhi";
+      rasm.loading = "lazy";
+      rasm.decoding = "async";
+      if (v.en && v.boy) { rasm.width = v.en; rasm.height = v.boy; }
+      else rasm.addEventListener("load", () => {
+        rasm.width = v.en = rasm.naturalWidth;
+        rasm.height = v.boy = rasm.naturalHeight;
+        joyla(true);
+      }, { once: true });
+      rasm.src = toza(v.rasm);
+      tugma.append(rasm);
+      tugma.addEventListener("click", () => kattalashtir(i));
+      return tugma;
     });
+
+    const yigiq = () => devor.classList.contains("yigiq");
+    const nisbat = (i) => (malumot[i].boy || 3) / (malumot[i].en || 2) + .07;
+
+    // Birinchi qator tartibi saqlanadi, qolganlari eng qisqa ustunga tushadi
+    function taqsimla(raqamlar, n) {
+      const ustunlar = Array.from({ length: n }, () => []);
+      const boylar = new Array(n).fill(0);
+      const qosh = (k, i) => { ustunlar[k].push(i); boylar[k] += nisbat(i); };
+      raqamlar.slice(0, n).forEach((i, k) => qosh(k, i));
+      raqamlar.slice(n).sort((a, b) => nisbat(b) - nisbat(a))
+        .forEach((i) => qosh(boylar.indexOf(Math.min(...boylar)), i));
+      return ustunlar.map((u) => u.sort((a, b) => a - b));
+    }
+
+    function joyla(majburiy) {
+      const en = devor.clientWidth;
+      const n = en > 980 ? 4 : en > 640 ? 3 : 2;
+      if (majburiy || n !== ustunSoni) {
+        ustunSoni = n;
+        const soni = yigiq() ? Math.min(boshida, kartalar.length) : kartalar.length;
+        devor.replaceChildren(...taqsimla([...Array(soni).keys()], n).map((raqamlar) => {
+          const ustun = document.createElement("div");
+          ustun.className = "devor-ustun";
+          ustun.append(...raqamlar.map((i) => kartalar[i]));
+          return ustun;
+        }));
+      }
+      // Yig‘iq holatda pastki chet eng qisqa ustun bo‘yicha tekis kesiladi
+      devor.style.maxHeight = yigiq()
+        ? Math.min(...[...devor.children].map((u) => u.offsetHeight)) + "px" : "";
+    }
+
+    if (kartalar.length <= boshida) {
+      devor.classList.remove("yigiq");
+      yana.hidden = true;
+    }
+    top1("#qoldi").textContent = "+" + (kartalar.length - boshida);
+    top1("#hammasi").addEventListener("click", () => {
+      devor.classList.remove("yigiq");
+      kartalar.slice(boshida).forEach((k) => k.classList.add("yangi"));
+      joyla(true);
+      yana.hidden = true;
+      kartalar[Math.min(boshida, kartalar.length - 1)].focus({ preventScroll: true });
+    });
+    joyla(true);
+    new ResizeObserver(() => joyla(false)).observe(devor.parentElement);
+
+    // Kattalashtirilgan ko‘rinish
+    const oyna = top1("#katta");
+    const kattaRasm = top1("#katta-rasm");
+    let hozir = 0;
+    const korsat = (i) => {
+      const chegara = yigiq() ? Math.min(boshida, kartalar.length) : kartalar.length;
+      hozir = (i + chegara) % chegara;
+      kattaRasm.src = toza(malumot[hozir].rasm);
+      kattaRasm.alt = (hozir + 1) + "-sharh, ota-onaning Telegramdagi xabari";
+    };
+    function kattalashtir(i) { korsat(i); oyna.showModal(); }
+    top1(".old", oyna).addEventListener("click", () => korsat(hozir - 1));
+    top1(".key", oyna).addEventListener("click", () => korsat(hozir + 1));
+    oyna.addEventListener("click", (hodisa) => {
+      if (hodisa.target === oyna || hodisa.target.closest(".yop")) oyna.close();
+    });
+    oyna.addEventListener("keydown", (hodisa) => {
+      if (hodisa.key === "ArrowRight") korsat(hozir + 1);
+      if (hodisa.key === "ArrowLeft") korsat(hozir - 1);
+    });
+    oyna.addEventListener("close", () => kartalar[hozir].focus({ preventScroll: true }));
   }
 
   // Sahifa surilganda sarlavha qatori oq fon oladi
