@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FESS operatsiyasi</title>
-<meta name="claude:search" content="LOR-jarroh Mirkamol Nosirjonovning FESS operatsiyasi (burun bo‘shliqlarini endoskop bilan, yuzda kesiksiz ochish) uchun taklif saytining oq-ko‘k varianti, adenoid-lor sayti uslubida. Uchta bo‘limi bor: taklif, Telegram’dagi yozma sharhlar skrinshotlari va Telegram orqali qabulga yozilish. Boshqa nomlari: FESS landing, LOR sayti, sinusit va burun polipi operatsiyasi sahifasi, ikkinchi variant.">
+<meta name="claude:search" content="LOR-jarroh Mirkamol Nosirjonovning FESS operatsiyasi (burun bo‘shliqlarini endoskop bilan, yuzda kesiksiz ochish) uchun taklif saytining oq-ko‘k varianti, adenoid-lor sayti uslubida. Uchta bo‘limi bor: taklif, bemorlarning yozma sharhlari va Telegram orqali qabulga yozilish. Boshqa nomlari: FESS landing, LOR sayti, sinusit va burun polipi operatsiyasi sahifasi, ikkinchi variant.">
 <meta name="description" content="Burun bo‘shliqlarini endoskop bilan operatsiya qilish (FESS). Bemorlar sharhlari va qabulga yozilish.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%231F6BFF'/%3E%3Cpath d='M13.5 4.5c-.3 5-2.3 7.5-5.7 11.5-1.5 1.8-.5 4.2 1.8 4.2 1 1.5 3.3 1.8 4.7.5M20 22v-9.5M16.5 16l3.5-3.5 3.5 3.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -141,26 +141,44 @@
   .yorliq-b i { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; color: #fff; background: var(--kok); }
   @keyframes suzish { 50% { transform: translateY(-10px); } }
 
-  /* ---------- 2. Yozma sharhlar (Telegram skrinshotlari) ---------- */
+  /* ---------- 2. Yozma sharhlar (Telegram ko‘rinishida) ---------- */
   .sharhlar { padding: 100px 0 96px; background: #F4F8FD; }
   .sharhlar-bosh { margin-bottom: 52px; }
-  .sharhlar-bosh h2 + p { max-width: 640px; margin-top: 20px; font-size: 18px; color: var(--siyoh-2); text-wrap: pretty; }
+  .sharh-izoh { max-width: 560px; margin: 30px auto 0; font-size: 14.5px; line-height: 1.55; text-align: center; color: var(--siyoh-2); text-wrap: balance; }
   .devor { --oraliq: 18px; position: relative; display: flex; align-items: flex-start; gap: var(--oraliq); }
   .devor.yigiq { overflow: hidden; }
   .devor.yigiq::after { content: ""; position: absolute; inset: auto 0 0; height: 200px; pointer-events: none; background: linear-gradient(rgba(244,248,253,0), #F4F8FD 88%); }
   .devor-ustun { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--oraliq); }
   .sharh {
     display: block; width: 100%;
+    container-type: inline-size;
     border-radius: 18px; overflow: hidden;
-    background: #fff;
+    text-align: left;
     box-shadow: 0 1px 2px rgba(11,27,51,.05), 0 14px 34px -18px rgba(11,27,51,.28);
     cursor: zoom-in;
     transition: transform .3s, box-shadow .3s;
   }
   .sharh:hover { transform: translateY(-4px); box-shadow: 0 1px 2px rgba(11,27,51,.05), 0 24px 44px -18px rgba(11,27,51,.35); }
-  .sharh img { width: 100%; height: auto; }
-  .sharh.yangi { animation: chiqish .5s var(--yumshoq) both; }
-  @keyframes chiqish { from { opacity: 0; transform: translateY(16px); } }
+  /* Yozishma: hamma o‘lcham em da, shuning uchun karta rasm kabi butunligicha kattayib-kichrayadi */
+  .yozishma {
+    --naqsh: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='232' height='232' viewBox='0 0 232 232'%3E%3Cpath d='M20 26c-5-9-18-2-9 8l9 8 9-8c9-10-4-17-9-8z M78 14l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z M128 24h26v20h-26zM128 31h26M141 24v20M141 24c-9 0-9-11-3-9 3 1 3 9 3 9s0-8 3-9c6-2 6 9-3 9z M190 40c-6-14 4-24 18-24 1 14-7 26-18 24zM190 40l11-15M186 46l4-6 M24 92c-8 0-8-11 0-11 1-8 14-9 16-1 9-2 10 12 1 12z M86 82a5 5 0 1 0 .1 0M86 82c-4-9 6-9 2 1 8-6 11 4 2 5 9 3 3 11-3 5 1 10-9 8-6 0-8 5-11-5-2-6-8-4-1-12 5-5z M136 78l12 12M133 90a10 10 0 1 1 14-14 10 10 0 1 1-14 14zM148 90l12 12 M194 92a13 13 0 1 0 .1 0M190 101v2M199 101v2M189 108c3 4 8 4 11 0 M16 150c0-14 10-20 18-20-6 8-2 20 10 20-6 9-28 12-28 0z M74 134h22v12c0 12-22 12-22 0zM96 137c8-1 8 11-1 10M80 128c-2-4 2-4 0-8M88 128c-2-4 2-4 0-8 M142 128c12 0 12 20 0 24-12-4-12-24 0-24zM142 152l-3 4h6zM142 156c-4 6 4 8 0 14 M190 152c2-14 22-14 24 0zM202 152v14c0 5-8 5-8 0M202 138v-3 M22 196l5-9 5 9 9 5-9 5-5 9-5-9-9-5z M76 206c-7-6-3-16 5-12 1-7 10-7 11 0 8-4 12 6 5 12-7 7-14 7-21 0z M130 192l26 8-26 9 5-9zM135 200h12 M196 190c-9 0-9 14 0 14 9 0 9-14 0-14zM188 208h16M192 212h8' fill='none' stroke='%237A1F6B' stroke-opacity='.26' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    display: flex; flex-direction: column; align-items: flex-start; gap: .28em;
+    padding: .6em .7em .8em;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", system-ui, sans-serif;
+    font-size: 5cqw; line-height: 1.27; letter-spacing: -.012em;
+    color: #0B0B0C;
+    background: var(--naqsh) 0 0 / 12em auto, linear-gradient(200deg, #E98FC4, #C878C6 38%, #A78CD6 68%, #E9B79B);
+  }
+  .fon-1 { background: var(--naqsh) 4em 2em / 12em auto, linear-gradient(160deg, #E7B196, #E48BC0 40%, #C46FBE 72%, #B06FC4); }
+  .fon-2 { background: var(--naqsh) 1em 6em / 12em auto, linear-gradient(215deg, #A79AD8, #C98BCB 45%, #E58CBE 76%, #E7AE98); }
+  .fon-3 { background: var(--naqsh) 7em 3em / 12em auto, linear-gradient(150deg, #B197DA, #DD8BC6 42%, #E9A5B0 72%, #E8BC97); }
+  .yozishma .kim { align-self: center; display: flex; align-items: center; gap: .5em; margin: .1em 0 .35em; padding: .28em .9em .28em .32em; border-radius: 99em; font-weight: 700; background: rgba(255,255,255,.82); }
+  .yozishma .kim i { width: 1.75em; height: 1.75em; display: grid; place-items: center; border-radius: 50%; font-size: .86em; font-style: normal; color: #fff; background: linear-gradient(160deg, #6FB1FF, #2F6BEB); }
+  .yozishma .xat { position: relative; max-width: 91%; padding: .42em .75em .5em .72em; border-radius: 1.05em; background: #fff; white-space: pre-line; overflow-wrap: anywhere; }
+  .yozishma .xat.oxirgi { border-bottom-left-radius: .2em; }
+  .yozishma .xat.oxirgi::before { content: ""; position: absolute; left: -.34em; bottom: 0; width: .8em; height: .8em; background: radial-gradient(circle at 0 0, transparent .62em, #fff .65em); }
+  .yozishma .javob { align-self: flex-end; max-width: 80%; margin-top: .2em; border-bottom-right-radius: .2em; background: #FBF4CF; }
+  .yozishma .javob::before { content: ""; position: absolute; right: -.34em; bottom: 0; width: .8em; height: .8em; background: radial-gradient(circle at 100% 0, transparent .62em, #FBF4CF .65em); }
   .yana { position: relative; z-index: 2; margin-top: -34px; text-align: center; }
   .yana[hidden] { display: none; }
   .yana p { margin-bottom: 22px; font-size: clamp(26px, 3vw, 38px); font-weight: 800; line-height: 1.1; letter-spacing: -.025em; }
@@ -171,7 +189,9 @@
   .katta-sharh { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 30px 84px; border: 0; background: transparent; }
   .katta-sharh[open] { display: grid; place-items: center; }
   .katta-sharh::backdrop { background: rgba(10,29,61,.9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-  .katta-sharh img { max-width: min(620px, 100%); max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); width: auto; height: auto; border-radius: 16px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.6); }
+  .katta-ich { width: min(640px, 100%); max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); overflow-y: auto; overscroll-behavior: contain; border-radius: 20px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.6); }
+  .katta-ich:focus-visible { outline-color: #fff; }
+  .katta-ich .yozishma { font-size: 20px; line-height: 1.36; }
   .katta-sharh button { position: absolute; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: rgba(255,255,255,.16); transition: background .2s; }
   .katta-sharh button:hover { background: rgba(255,255,255,.3); }
   .katta-sharh button:focus-visible { outline-color: #fff; }
@@ -240,12 +260,12 @@
     .taklif-izoh { margin-bottom: 28px; font-size: 17px; }
     .sharhlar { padding: 64px 0 56px; }
     .sharhlar-bosh { margin-bottom: 32px; }
-    .sharhlar-bosh h2 + p { margin-top: 14px; font-size: 17px; }
     .devor { --oraliq: 10px; }
     .yana .tugma { gap: 8px; padding: 14px 12px; font-size: min(16px, 4vw); white-space: nowrap; }
     .sharh { border-radius: 12px; }
     .katta-sharh { padding: 78px 12px 92px; }
-    .katta-sharh img { max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); }
+    .katta-ich { max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); border-radius: 16px; }
+    .katta-ich .yozishma { font-size: 18px; }
     .katta-sharh .old { left: calc(50% - 62px); top: auto; bottom: 22px; }
     .katta-sharh .key { right: calc(50% - 62px); top: auto; bottom: 22px; }
     .yorliq { padding: 11px 14px; border-radius: 16px; }
@@ -271,7 +291,6 @@
     .yorliq { animation: none; }
     .js .chiq { opacity: 1; transform: none; transition: none; }
     .tugma, .sharh { transition: none; }
-    .sharh.yangi { animation: none; }
   }
 </style>
 <script>document.documentElement.classList.add("js");</script>
@@ -326,16 +345,13 @@
   </div>
 </section>
 
-<!-- ============ 2. YOZMA SHARHLAR (Telegram skrinshotlari) ============
-     Rasmlar "sharhlar" papkasida, ro‘yxati pastdagi SOZLAMA ichida.
-     DIQQAT: hozirgi sharhlar adenoid operatsiyasi haqida. FESS bemorlarining
-     sharhlari qo‘yilganda, quyidagi uchta yozuvni ham almashtiring. -->
+<!-- ============ 2. YOZMA SHARHLAR ============
+     Matnlar pastdagi SOZLAMA ro‘yxatida, bemorlar yozganidek so‘zma-so‘z. -->
 <section class="sharhlar" id="sharhlar" aria-labelledby="sharhlar-h">
   <div class="ich">
     <div class="sharhlar-bosh chiq">
       <p class="ustyozuv"><i></i>Yozma sharhlar</p>
-      <h2 id="sharhlar-h">Ota-onalar <em>qoldirgan yozma xabarlar</em></h2>
-      <p>Bu xabarlarni farzandi Dr. Mirkamolda <b>adenoid operatsiyasidan</b> o‘tgan <span style="white-space:nowrap">ota-onalar</span> yozgan. Natija har kimda har xil bo‘lishi mumkin.</p>
+      <h2 id="sharhlar-h">Bemorlar <em>qoldirgan yozma xabarlar</em></h2>
     </div>
     <div class="devor yigiq chiq" id="devor"></div>
     <div class="yana" id="yana">
@@ -345,11 +361,12 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </button>
     </div>
+    <p class="sharh-izoh">Burun operatsiyasidan o‘tgan bemorlar va yaqinlarining xabarlari, so‘zma-so‘z. Natija har kimda har xil bo‘lishi mumkin.</p>
   </div>
 </section>
 
 <dialog class="katta-sharh" id="katta" aria-label="Sharh, kattalashtirilgan">
-  <img id="katta-rasm" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="">
+  <div class="katta-ich" id="katta-ich" tabindex="0"></div>
   <button class="old" type="button" aria-label="Oldingi sharh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></button>
   <button class="key" type="button" aria-label="Keyingi sharh"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
   <button class="yop" type="button" autofocus aria-label="Yopish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -407,33 +424,65 @@ const SOZLAMA = {
   manzil: "Toshkent shahar, Yunusobod tumani, Shahriston metro yonida, «ProfMed Service» klinikasi",
   litsenziya: "",                    // raqam yozilsa, sahifa pastida chiqadi
 
-  // Yozma sharhlar: Telegram skrinshotlari. Faqat haqiqiy sharhlar qo‘yiladi.
-  //   Rasmni "sharhlar" papkasiga soling va shu yerga bitta qator qo‘shing.
-  //   en va boy rasmning o‘lchami (yozilmasa ham ishlaydi).
-  boshida: 10,       // tugma bosilguncha nechta sharh ko‘rinadi
+  // Yozma sharhlar. Faqat bemorlarning haqiqiy xabarlari, so‘zma-so‘z.
+  //   ism: faqat ism (familiya va telefon raqami yozilmaydi), bo‘sh bo‘lsa ko‘rinmaydi
+  //   til: "uz", "uz-Cyrl" yoki "ru"; javob: klinika javobi ko‘rinsinmi
+  //   xabarlar: har bir xabar alohida "qo‘shtirnoq" ichida, yangi qator uchun \n
+  javobMatni: "Rahmat. Alloh shifo berib bizni sababchi qiganiga xursandmiz😊",
   sharhlar: [
-    { rasm: "sharhlar/01.webp", en: 591, boy: 719 },
-    { rasm: "sharhlar/02.webp", en: 800, boy: 527 },
-    { rasm: "sharhlar/03.webp", en: 538, boy: 721 },
-    { rasm: "sharhlar/04.webp", en: 563, boy: 1030 },
-    { rasm: "sharhlar/05.webp", en: 537, boy: 723 },
-    { rasm: "sharhlar/06.webp", en: 591, boy: 1122 },
-    { rasm: "sharhlar/07.webp", en: 536, boy: 891 },
-    { rasm: "sharhlar/08.webp", en: 563, boy: 1048 },
-    { rasm: "sharhlar/09.webp", en: 591, boy: 947 },
-    { rasm: "sharhlar/10.webp", en: 591, boy: 662 },
-    { rasm: "sharhlar/11.webp", en: 591, boy: 1113 },
-    { rasm: "sharhlar/12.webp", en: 561, boy: 1044 },
-    { rasm: "sharhlar/13.webp", en: 591, boy: 1005 },
-    { rasm: "sharhlar/14.webp", en: 591, boy: 973 },
-    { rasm: "sharhlar/15.webp", en: 591, boy: 927 },
-    { rasm: "sharhlar/16.webp", en: 562, boy: 1088 },
-    { rasm: "sharhlar/17.webp", en: 591, boy: 994 },
-    { rasm: "sharhlar/18.webp", en: 561, boy: 1105 },
-    { rasm: "sharhlar/19.webp", en: 586, boy: 684 },
-    { rasm: "sharhlar/20.webp", en: 431, boy: 1033 },
-    { rasm: "sharhlar/21.webp", en: 561, boy: 1115 },
-    { rasm: "sharhlar/22.webp", en: 591, boy: 995 }
+    {
+      ism: "Ilhom", til: "uz", javob: false,
+      xabarlar: [
+        "1.Burun polipi 14 yildan beri bor Mirkamol doctor operatsiya qilgan bemorlari bilan ijtimoiy tarmoqda qilgan videolari va opertasiyadan keyingi xolatlari meni etiborimni tortdi.\n2.Doctorning chet el davlatlarida malaka oshirishi kuchli bilimga egaligi ishonchimni yanada oshirdi.\n3.Polip bor vaqti bosh og'rig'i, qon bosim oshishi, yurak soxasidagi og'riqlar, yaxshi uxlolmaslik, hid bilish yo'qligi, doimiy charchoq sanasak juda ko'p muammolarga duch kelganman.\n4.Boshqa joyda 2 marta operatsiya qildirganman lekin natija bermagan.\n5.Mirjamol doctor chuqur tekshiruvlar qilip polipni paydo bo'lish sababini aniqlab keyin operatsiya qildilar va operatsiyadan keyin o'zi 1 oylik har kuni muolaja qilishlari keyingi bosqichga juda katta tasir qildi yaxshi tomonga.\n6.Operatsiyadan oldin qo'rqganman oldingi operatsiyaga o'xshash bo'ladi deb lekin zamonaviy uskunalar va mukammal bilim bilan yondashilgan operatsiya juda zo'r o'tdi.\n7.Operatsiyadan keyin o'zimga kelishim va narkoz tasiri juda tez tarqaldi hozirda o'zimni hech nima ko'rmaganday xis qilaman olloxga bexisob shukur.\n8.Doctor tanlashda to'g'ri qaror qilganimga aminman buni natijasi o'zimni juda yaxshi xis qildim\n9.dr.Mirkamol Nosirjonovga va uning jamoasiga buning uchun kattadan-katta raxmatlar aytaman sizlardan olloxim u dunyo yu bu dunyo rozi bo'lsin.\n10.Operatsiyadan ko'rqib yoki ishonmay yurgan bemorlarga hech ikkilanmasdan meni telefon nomerlarimni berovringlar haqiqiy \"отзифни\"eshitishadi."
+      ]
+    },
+    {
+      ism: "", til: "uz", javob: true,
+      xabarlar: [
+        "1. Uxlashda muammoga duch kelardik.\n2. Operatsiyaning natijasi va u bilan bog'liq umumiy narkoz jarayoni.\n3. Bu 3 marta operatsiya qilinishi. Avvalgisi 2 yil oldin qilingan.\n4. Avval ushbu klinikada operatsiya qildirganmiz. Tibbiy maslahat davomida Mirkamol Abdusattorovich o'zlaring bilim, malaka va bosiqlik bilan holatni tushuntirib berdilar.\n5. Operatsiya yaxshi o'tdi.\n6. Uxlashida muammo yo'qoldi.\n7. Ushbu klinikaga kelib tibbiy maslahat olishlarini tavsiya qilaman."
+      ]
+    },
+    {
+      ism: "Zaynab", til: "uz", javob: false,
+      xabarlar: [
+        "1 Burundan ko‘p miqdorda kecha yu kunduz balg‘am kelishi, bosh qattiq og‘rig‘i, polip sababli balg‘am ko‘p yutilgandan bronx yo‘llari infeksiyalanib bronxial astma kelib chiqdi va allergiya paydo bòlib antibiotikka reaksiya bo‘lib qoldim. Ikkinchi marotaba antibiotik olganimda anafilaktik shok yuzaga keldi. Ikkinchi reaksiya birinchisidan og‘irroq bo‘ldi.Burun juda bitishi. Oxirida ko‘zning medial devori yemirilib ko‘zim qattiq og‘ridi.\n\n2 Mani eng ko‘p xavotirga solgan narsa reaksiya bo‘ldi. Chunki o‘lib qolishimga bir bahya qolgandi. Shunga operatsiya qildrmay 1 yil yurdim ko‘p ko‘p burnumdan ham tomogimdan ham balg‘am kelardi. Ohiri majbur buldim ko‘zimning medial devori yemirilib qattiq og‘ridi.\n\n3 Burun polipi bilan 1 yildan oshiq yashadim.\n\n4. Man kasalim sabab instagrammdan 4 ta duxtirni ishini ancha oy kuzatib bordim va ahvolim ancha yomonlashgandan keyin Toshkentga yo‘l oldim.\nToshkentga borib to‘rttala duxtrni qabuliga kirib ularning ichidan eng sinchikovi kompyuternya tomografiyadan ko‘z medial devori yemirilganligini topganligi va o‘ta extiyotkorligi, reaksiya bor deganimda o‘ylab ehtiyot bo‘lib analizlar topshirtirib dorilar yozib bergani va operatsiyadan keyin 1 oy o‘z nazoratida bo‘lishimni aytgani mani ko‘nglimni xavotirini bosdi.\nQo‘rquvlarimga dalda bo‘ldi. Chunki eng qo‘rqqanim reaksiya bo‘lib operatsiya paytida o‘lib qolaman deb qo‘rqqandim. Buni Olloh bildi o‘zim bildim.\n\n5 Operatsiya jarayoni shunchalik yaxshi o‘tishini bilganimda bunchalik qo‘rqmagan bo‘lardim.\nBitta ham og‘riqsiz narkozdan ko‘zimni ochdim va Ollohga hamdu sanolar aytdim.\n\n6. Operatsiyadan keyin umuman boshim og‘rimaydigan bo‘ldi. Burun bitishi, balg‘am, yuz suyaklari atrofidagi og‘riqlardan batamom qutuldim. Hozirda burnimdan yaxshi nafas olaman.\n\n7. Qo‘rqmasdan boshqa kasalliklarni ham keltirib chiqarmasidan oldin operatsiya qildirishlarini tavsiya qilaman.Hech ham qo‘rqmanglar.Biz o‘ylaganchalik qiyin emas ekan.\n\nMan Mirkamol Nosirjonovga o‘z minnatdorchiligimni bildiraman. Ota-onasiga rahmat."
+      ]
+    },
+    {
+      ism: "", til: "uz-Cyrl", javob: true,
+      xabarlar: [
+        "Нафас олишим қийин эди йўтал аллергияга ўхшаш, хурак, нафас тиқилиш.",
+        "Қўрқардим ширам ё оғриқ бўлади деб.",
+        "Малакали шифокор деб тавсия қилишди Миркамол врачни рахмат умридан барака, топсин авалом худо ула сабабчи рахмат умрлари узоқ бўлсин илохим.",
+        "Операция яхши бир ухлаб турсам бўлди дийишти зўр",
+        "Операция данг сўнг яхши ўзгариш енгил, уйқу яхши аллергия йўқ нафас олишларим хам яхши",
+        "Операция қилишни, хеч нима бўмиди енгил бўлишади шунча йил азобланиб юрардим маслахатим лорга келишсин."
+      ]
+    },
+    {
+      ism: "Gozal", til: "ru", javob: false,
+      xabarlar: [
+        "1. Постоянно был заложен нос, приходилось дышать ртом, особенно ночью, из-за чего плохо высыпалась и просыпалась с сухостью во рту. Снизилось обоняние, быстрая утомляемость и ощущение, что простуда или насморк не проходят месяцами.\n2.Больше всего пугала сама неизвестность: насколько болезненной будет операция и восстановление после неё, а также риск, что полипы со временем появятся снова.\n3. С проблемой жила несколько лет, и решалась на операцию почти год. Сомневалась, потому что долго пыталась обойтись каплями и спреями, боялась хирургического вмешательства и надеялась, что состояние само стабилизируется, но дыхание становилось только хуже.\n4. Выбрала Миркамол ака по отзывам и рекомендациям родственников, которым он уже помог. На консультации сразу расположил к себе: подробно объяснил причину симптомов, показал снимок, честно рассказал о ходе операции и реабилитации.\n5. Операция прошла спокойнее, чем я ожидала: сильной боли во время вмешательства не было, чувствовался скорее легкий дискомфорт. В первые дни после процедуры были неприятные ощущения из-за отёка и ухода за полостью носа, но врач дал чёткие рекомендации, и этот период прошёл вполне терпимо.\n6. Главное — снова стало легко дышать носом, улучшился сон и заметно прибавилось энергии днём. Постепенно вернулось обоняние, прошла постоянная заложенность и голова стала гораздо яснее.\n7. Не стоит годами терпеть нехватку воздуха и жить на сосудосуживающих каплях — лучше сходить на очную консультацию к опытному специалисту и задать все волнующие вопросы. Своевременное лечение заметно улучшает качество жизни, а грамотный врач помогает пройти путь без лишнего страха."
+      ]
+    },
+    {
+      ism: "", til: "uz", javob: false,
+      xabarlar: [
+        "1. Operatsiyadan oldin uhlashga qiynalar edim, har doim ertalab boshimda og'riq bilan uyg'onar, kuni bilan ham doim boshim og'rir edi. Har doim miyamga kislorod yetishmayotganini his qilar edim. Lanchlik, uyqusizlik doimiy hamroxim edi. Keyin juda ko'p burnim bitib qolar, nafas olishga qiynalar edim.\n\n2. Narkozdan keyin uyg'onmasamchi degan qo'rquv bor edi.\n\n3. Burnim bilan muammo 2017 yillarda boshlangan, operatsiya qildirishga 2 yilcha ikkilanib yurdim. Albatta qo'rquv, yuqorida ta'kidlaganimdek, narkozdan keyin uyg'onamanmi yo'qmi degan qo'rquv bor edi.\n\n4. Instagram ijtimoiy tarmoqi orqali lor shifokorlarni juda ko'p kuzatar edim. Nosirjonov Mirkamol akani ham aynan instagram sahifalari orqalu taniganman. Ularda davolangan, shifo topgan juda ko'p bolalarni guvohi bo'ldim. Dastlab qizlarimni olib kelganman ko'rikka. Ularni davolagan edilar. Ularni samimiy munosabatlari ayniqsa juda yoqqan. Menga qo'rquvimni yengishimga yordam berganlar. Ixlos ham asosiy sabablardan biri bo'lsa kerak.",
+        "5. Operatsiya kutganimdan ham yaxshi o'tdi. Narkozdan keyin biroz o'zimga kelishga qiynaldim, lekin boshqa muammolarga duch kelmadim.",
+        "6. Operatsiyadan keyin to'yib to'yib nafas oladigan bo'ldim 😊 atrof yorug' bo'lgandek edi, kayfiyatim ham yaxshi bo'lib uyg'onadigan bo'ldim 😊🙏",
+        "7. Agar burningizda biror muammo bo'lsa, kechalari uxlashga, nafas olishga qiynlasangiz hech ikkilanmasdan, vaqtni ketkazmasdan doktor Mirkamol Nosirjonovga murojaat qilishingiz mumkin. Qo'li yengil lor shifokor. Shaxsan o'zim juda ko'p lor shifokorlar ko'rigiga borganman, lekin ulardek insoniy hislatlarga ega shifokorlar juda kam. Operatsiyadan keyin hozirgacha juda ko'p yaqinlarimga, do'stlarimga, kim mendan lor shifokor so'rasa faqat ularnu tavsiya qilaman."
+      ]
+    },
+    {
+      ism: "", til: "uz", javob: true,
+      xabarlar: [
+        "Assalom alekum",
+        "Operatsiyadan oldin rosa womolirdi yotali xc toxtamasti liceniya osegab burni oqardi yaxwi nafasam olomasti",
+        "Mirkamol Abdusattarovici instagramdan quzatib borganman kop aperatsiyala otiqizganlarin korib dme yaxwi vrac db aynan ulaga borganman",
+        "opiratsiyadan oziga keganidan keyin oglim srazu nafas oliwlari yaxwilangan yotaliyam qogan kam womolidigan bogan"
+      ]
+    }
   ]
 };
 
@@ -502,37 +551,52 @@ const SOZLAMA = {
     });
   }
 
-  // Yozma sharhlar devori: rasmlar ustunlarga teng taqsimlanadi, bosilsa kattalashadi
+  // Yozma sharhlar devori: kartalar ustunlarga teng taqsimlanadi, bosilsa kattalashadi
   function sharhlar() {
     const devor = top1("#devor");
     const yana = top1("#yana");
-    const malumot = SOZLAMA.sharhlar.filter((v) => v && toza(v.rasm));
-    const boshida = Math.max(1, SOZLAMA.boshida || 10);
+    const malumot = SOZLAMA.sharhlar.filter((v) => v && v.xabarlar && v.xabarlar.length);
     let ustunSoni = 0;
+
+    const yasa = (sinf, matn) => {
+      const el = document.createElement("span");
+      el.className = sinf;
+      if (matn) el.textContent = matn;
+      return el;
+    };
+    function yozishma(v, i) {
+      const quti = yasa("yozishma fon-" + (i % 4));
+      const ism = toza(v.ism);
+      if (ism) {
+        const kim = yasa("kim");
+        const belgi = document.createElement("i");
+        belgi.textContent = ism.charAt(0).toUpperCase();
+        belgi.setAttribute("aria-hidden", "true");
+        kim.append(belgi, ism);
+        quti.append(kim);
+      }
+      v.xabarlar.forEach((xat, k) => {
+        const el = yasa("xat" + (k === v.xabarlar.length - 1 ? " oxirgi" : ""), xat);
+        if (toza(v.til)) el.lang = toza(v.til);
+        quti.append(el);
+      });
+      if (v.javob && toza(SOZLAMA.javobMatni)) quti.append(yasa("xat javob", toza(SOZLAMA.javobMatni)));
+      return quti;
+    }
 
     const kartalar = malumot.map((v, i) => {
       const tugma = document.createElement("button");
       tugma.type = "button";
       tugma.className = "sharh";
-      tugma.setAttribute("aria-label", (i + 1) + "-sharhni kattalashtirish");
-      const rasm = document.createElement("img");
-      rasm.alt = "Ota-onaning Telegramdagi sharhi";
-      rasm.loading = "lazy";
-      rasm.decoding = "async";
-      if (v.en && v.boy) { rasm.width = v.en; rasm.height = v.boy; }
-      else rasm.addEventListener("load", () => {
-        rasm.width = v.en = rasm.naturalWidth;
-        rasm.height = v.boy = rasm.naturalHeight;
-        joyla(true);
-      }, { once: true });
-      rasm.src = toza(v.rasm);
-      tugma.append(rasm);
+      tugma.setAttribute("aria-label", (toza(v.ism) || (i + 1) + "-bemor") + ": sharhni katta qilib o‘qish");
+      tugma.append(yozishma(v, i));
       tugma.addEventListener("click", () => kattalashtir(i));
       return tugma;
     });
 
     const yigiq = () => devor.classList.contains("yigiq");
-    const nisbat = (i) => (malumot[i].boy || 3) / (malumot[i].en || 2) + .07;
+    // Kartaning taxminiy bo‘yi: matn uzunligi va xabarlar soniga qarab
+    const nisbat = (i) => malumot[i].xabarlar.join("").length / 38 + malumot[i].xabarlar.length + (malumot[i].javob ? 3 : 0) + 2;
 
     // Birinchi qator tartibi saqlanadi, qolganlari eng qisqa ustunga tushadi
     function taqsimla(raqamlar, n) {
@@ -550,45 +614,41 @@ const SOZLAMA = {
       const n = en > 980 ? 4 : en > 640 ? 3 : 2;
       if (majburiy || n !== ustunSoni) {
         ustunSoni = n;
-        const soni = yigiq() ? Math.min(boshida, kartalar.length) : kartalar.length;
-        devor.replaceChildren(...taqsimla([...Array(soni).keys()], n).map((raqamlar) => {
+        devor.replaceChildren(...taqsimla([...kartalar.keys()], n).map((raqamlar) => {
           const ustun = document.createElement("div");
           ustun.className = "devor-ustun";
           ustun.append(...raqamlar.map((i) => kartalar[i]));
           return ustun;
         }));
       }
-      // Yig‘iq holatda pastki chet eng qisqa ustun bo‘yicha tekis kesiladi
-      devor.style.maxHeight = yigiq()
-        ? Math.min(...[...devor.children].map((u) => u.offsetHeight)) + "px" : "";
+      // Yig‘iq holatda devorning tepasi ko‘rinadi, pasti tekis kesilib so‘nadi
+      const ustunlar = [...devor.children];
+      const chegara = yigiq()
+        ? Math.min(...ustunlar.map((u) => u.offsetHeight), ustunlar[0].offsetWidth * 3.6) : Infinity;
+      devor.style.maxHeight = yigiq() ? chegara + "px" : "";
+      kartalar.forEach((k) => { k.inert = k.offsetTop > chegara - 120; });
     }
 
-    if (kartalar.length <= boshida) {
-      devor.classList.remove("yigiq");
-      yana.hidden = true;
-    }
-    top1("#qoldi").textContent = "+" + (kartalar.length - boshida);
+    top1("#qoldi").textContent = kartalar.length + " ta";
     top1("#hammasi").addEventListener("click", () => {
       devor.classList.remove("yigiq");
-      kartalar.slice(boshida).forEach((k) => k.classList.add("yangi"));
       joyla(true);
       yana.hidden = true;
-      kartalar[Math.min(boshida, kartalar.length - 1)].focus({ preventScroll: true });
+      kartalar[0].focus({ preventScroll: true });
     });
     joyla(true);
     new ResizeObserver(() => joyla(false)).observe(devor.parentElement);
 
-    // Kattalashtirilgan ko‘rinish
+    // Kattalashtirilgan ko‘rinish: matn katta harflarda, uzuni ichida suriladi
     const oyna = top1("#katta");
-    const kattaRasm = top1("#katta-rasm");
+    const ich = top1("#katta-ich");
     let hozir = 0;
     const korsat = (i) => {
-      const chegara = yigiq() ? Math.min(boshida, kartalar.length) : kartalar.length;
-      hozir = (i + chegara) % chegara;
-      kattaRasm.src = toza(malumot[hozir].rasm);
-      kattaRasm.alt = (hozir + 1) + "-sharh, ota-onaning Telegramdagi xabari";
+      hozir = (i + kartalar.length) % kartalar.length;
+      ich.replaceChildren(yozishma(malumot[hozir], hozir));
+      ich.scrollTop = 0;
     };
-    function kattalashtir(i) { korsat(i); oyna.showModal(); }
+    function kattalashtir(i) { korsat(i); oyna.showModal(); ich.scrollTop = 0; }
     top1(".old", oyna).addEventListener("click", () => korsat(hozir - 1));
     top1(".key", oyna).addEventListener("click", () => korsat(hozir + 1));
     oyna.addEventListener("click", (hodisa) => {
@@ -598,7 +658,7 @@ const SOZLAMA = {
       if (hodisa.key === "ArrowRight") korsat(hozir + 1);
       if (hodisa.key === "ArrowLeft") korsat(hozir - 1);
     });
-    oyna.addEventListener("close", () => kartalar[hozir].focus({ preventScroll: true }));
+    oyna.addEventListener("close", () => { if (!kartalar[hozir].inert) kartalar[hozir].focus({ preventScroll: true }); });
   }
 
   // Sahifa surilganda sarlavha qatori oq fon oladi
